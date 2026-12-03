@@ -1,0 +1,22 @@
+{
+ "pairs": [
+  {
+   "name": "app",
+   "web": [
+    "app",
+    "lib"
+   ],
+   "phone": [
+    "android"
+   ]
+  }
+ ],
+ "webOnly": {},
+ "phoneOnly": {},
+ "baseline": {
+  "app": {
+   "web": [],
+   "phone": []
+  }
+ }
+}
